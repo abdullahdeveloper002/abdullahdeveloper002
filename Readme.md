@@ -47,6 +47,6 @@ Always exploring new ways to refine performance and push the boundaries of moder
 
 ## Quote
 
-> “Turning ideas into real-world applications with clean code, creativity, and precision.”
+“Turning ideas into real-world applications with clean code, creativity, and precision.”
 
-<h3 align="center">Building, learning, and improving — one line of code at a time.</h3>
+<h3 align="center">Building, learning, and improving one line of code at a time.</h3>
